@@ -1,0 +1,29 @@
+Ledgus v6 Chaos Test Report
+==================================================
+
+Test Name: deterministic_test_1
+Timestamp: Sat Sep 27 08:37:21 2025
+Base Seed: 12345
+Number of Nodes: 2
+Number of Cycles: 15
+Simulation Duration: 5.01s
+
+Global Run Hash: 16d87ceb56c1978b52309ad87ba1db8cbfc16b9dc036208d07f0d095efa4b492
+
+Performance Metrics:
+  Total Duration: 5.01s
+  Number of Cycles: 15
+  Anomalies Detected: 16
+  Healing Actions: 1
+  Arbitrage Success Rate: 73.48%
+  Governance Convergence: 0.90
+
+Security Summary:
+  Total Security Tests: 8
+  Successful Attacks: 3
+  Attack Success Rate: 37.50%
+  Vulnerabilities Found: 3
+  Severity Distribution: {'high': 2, 'low': 1, 'medium': 5}
+
+Node Recovery Times:
+  Node node_0: 0.20s
