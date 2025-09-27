@@ -8,6 +8,13 @@
 Ledgus/
 ├── src/                          # Source code
 │   ├── core/                     # Core system modules
+│   │   ├── node_coordinator_v2.py
+│   │   ├── deterministic_primitives.py
+│   │   ├── state_canonicalizer.py
+│   │   ├── deterministic_queue.py
+│   │   ├── partition_timing.py
+│   │   ├── network_fault_injector.py
+│   │   ├── state_hasher.py
 │   │   ├── synthetic_asset_creation_management.py
 │   │   ├── multi_node_coordination.py
 │   │   └── autonomous_protocol_generation.py
@@ -40,8 +47,13 @@ Ledgus/
 │   ├── api/                      # API documentation
 │   └── examples/                 # Usage examples
 ├── tests/                        # Test suites
-│   └── chaos/                    # Chaos testing framework
+│   ├── chaos/                    # Chaos testing framework
+│   │   └── node_coordinator/     # Mission-critical NodeCoordinator tests
+│   └── tools/                    # Test utilities
 ├── tools/                        # Utility tools
+├── consensus_ingestor/           # Consensus layer components
+├── state_mirror/                 # State mirroring (Rust)
+├── swap_simulator/               # Swap simulation (Go)
 ├── requirements.txt              # Python dependencies
 └── README.md                     # This file
 ```
